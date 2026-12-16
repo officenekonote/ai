@@ -1,14 +1,14 @@
 :root {
   color-scheme: light;
-  --background: #f8f8f0;
-  --paper: #efefe5;
-  --white: #fffffa;
-  --ink: #16254b;
-  --muted: #475471;
-  --blue: #2648cf;
-  --blue-dark: #1735a8;
-  --blue-pale: #e8edfc;
-  --line: #d9ded5;
+  --background: #f7f9fc;
+  --paper: #eef2f8;
+  --white: #ffffff;
+  --ink: #1f2933;
+  --muted: #52606d;
+  --blue: #1f5fbf;
+  --blue-dark: #174a96;
+  --blue-pale: #eaf1fc;
+  --line: #d5dce6;
   --shell: 1120px;
 }
 
@@ -188,7 +188,7 @@ h1 span { overflow-wrap: anywhere; }
   min-height: 452px;
   width: 100%;
   overflow: hidden;
-  background: #d0ba99;
+  background: #ffffff;
   border-radius: 8px 106px 8px 8px;
 }
 
@@ -199,7 +199,7 @@ h1 span { overflow-wrap: anywhere; }
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: 48% 51%;
+  object-position: 60% 50%;
 }
 
 .photo-note {
@@ -479,3 +479,9 @@ h3 {
 
 .profile-photo { display: block; width: 132px; height: 132px; border-radius: 50%; object-fit: cover; margin: 16px 0 12px; }
 .profile-bio { margin-top: 9px; line-height: 1.8; }
+
+.hero-badges { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.badge { display:inline-block; padding:4px 14px; border-radius:999px; font-weight:700; font-size:.9rem; background:var(--blue-pale); color:var(--blue-dark); border:1px solid #c9d8f2; }
+.badge-accent { background:#f2c94c; color:#1f2933; border-color:#f2c94c; }
+.hero-facts small { font-size:.8rem; margin-left:2px; }
+.notice { margin-top:18px; padding:14px 18px; border-radius:8px; background:#fff6d6; border-left:4px solid #f2c94c; font-size:.95rem; line-height:1.7; }
